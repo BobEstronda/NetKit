@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "NetKit",
+	"Description": "Núcleo genérico de comunicação: cliente HTTP com novas tentativas, WebSocket com reconexão e fila, política de URL (TLS) e carregador de texturas remotas com cache. Não conhece nenhum servidor específico.",
+	"Category": "Networking",
+	"CreatedBy": "Alessandro Cristoffer",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "NetKit",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault"
+		}
+	]
+}
