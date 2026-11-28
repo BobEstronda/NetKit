@@ -8,10 +8,6 @@ Transporte que não conhece nenhum servidor específico. O que muda de um servid
 | `INetKitEnvelope` | onde estão os dados e o erro na resposta HTTP | `FNetKitJsonEnvelope` (REST puro), `FNetKitDataErrorEnvelope` (`{data}/{error}`) |
 | `INetKitSocketProtocol` | formato das mensagens do WebSocket, handshake e como casar respostas | `FNetKitJsonRpcProtocol` (JSON-RPC 2.0); a Rocco tem o `FRoccoSocketProtocol` |
 
-O plugin `RoccoViewerAPI` é um exemplo completo: Bearer + `{data}/{error}` no HTTP e um protocolo próprio no socket.
-
-Funciona em C++ e em Blueprint (seção abaixo).
-
 **Guia completo, passo a passo, com receitas e tabela de erros: [Docs/GuiaDeUso.md](Docs/GuiaDeUso.md).**
 
 ## Blueprint
