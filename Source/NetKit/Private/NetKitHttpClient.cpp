@@ -154,7 +154,9 @@ void FNetKitHttpClient::SendJson(const FNetKitHttpRequest& Request, FOnJson OnDo
 		const FNetKitError Error = Parser->Parse(Response, Data);
 		if (Error.IsSet())
 		{
-			UE_LOG(LogNetKit, Warning, TEXT("HTTP %s %s: %s"), *Verb, *Path, *Error.ToString());
+			// details usually says which field was refused (400/422). The request body is never logged: it may carry a password.
+			UE_LOG(LogNetKit, Warning, TEXT("HTTP %s %s: %s%s%s"), *Verb, *Path, *Error.ToString(),
+				Error.DetailsJson.IsEmpty() ? TEXT("") : TEXT(" details: "), *Error.DetailsJson.Left(1000));
 			if (OnDone) OnDone(nullptr, Error);
 			return;
 		}
